@@ -1,5 +1,7 @@
 # LUMA privacy policy
 
+[Open the privacy policy on GitHub Pages](https://co-intelligencer.github.io/luma-privacy/)
+
 LUMA Period, Moon, Cycle Track · com.luma.cycles
 
 LUMA works offline. You can use it without an account. We don’t receive your cycle history or journal, sell personal information, show advertising or use analytics or tracking services.
